@@ -1,0 +1,6 @@
+{
+  "name": "টেট্রাস 3D",
+  "description": "ত্রিমাত্রিক (3D) টেট্রাস গেম — বাংলা UI, 3D ক্যামেরা কন্ট্রোল ও অফলাইন হাই-স্কোর সহ",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
